@@ -1,4 +1,4 @@
-#  
+#  Experience king legacy like never before with king legacy elite Script, the #1 Script. Includes auto-heal and unlimited stamina for unbeatable
 
 
 
